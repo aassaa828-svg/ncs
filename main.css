@@ -1,0 +1,54 @@
+body * {
+    font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, system-ui, Roboto, 'Helvetica Neue', 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', sans-serif !important;
+}
+.subbtn {
+    font-size:14px; font-weight: 500; background:#ff9496;
+    padding:10px 30px; border-radius: 5px; width:max-content;
+    position: absolute; right:0;
+}
+.subbtn:hover {background:#FF383C; color:#fff;}
+img {width:100%;}
+header {
+    display:flex; justify-content: space-between; 
+    align-items: center; padding:20px 80px;
+    border-bottom:1px solid #000;
+    position: fixed; width:100%; z-index:999;
+    background:rgba(255,255,255,0.7);
+    }
+header h1 {width:300px;}
+header ul {
+    display:flex; gap:40px; position:absolute;
+    left:50%; transform: translateX(-50%);
+}
+header ul li {font-size:20px; font-weight: 500;}
+header button {background:none;}
+/* ====================================================== */
+#container {
+    padding:200px 300px; display:flex; flex-flow: column;
+    gap:80px;
+}
+#container .title {
+    position: relative;
+    display:flex; flex-flow: column; 
+    gap:10px; width:100%; margin-bottom:
+}
+#container .title .subbtn {right:0;}
+#container .title h2 {font-size:40px; font-weight: 500;}
+#container .title p {font-size:14px;}
+#container .card {
+    display:flex; flex-flow: column; gap:20px;
+    position: relative; width:100%;
+}
+#container .card h3 {font-size:20px; font-weight: 500;} 
+#container .card h4 {
+    font-size:20px; font-weight: 500; line-height: 140%;
+} 
+#container .card p {font-size:20px; line-height: 150%;} 
+footer {
+    display:flex; justify-content: center; align-items: center;
+    padding:80px; background:#000;
+}
+footer address {
+    font-family: "Noto Serif KR", serif !important;
+    font-size:20px; font-weight: 500; color:#fff;
+}
